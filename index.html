@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Taste the Best, Feel the Rest</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader">
+            <div class="pizza-slice"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Floating Food Icons -->
+    <div class="floating-icons">
+        <i class="fas fa-pizza-slice float-icon icon-1"></i>
+        <i class="fas fa-hamburger float-icon icon-2"></i>
+        <i class="fas fa-drumstick-bite float-icon icon-3"></i>
+        <i class="fas fa-ice-cream float-icon icon-4"></i>
+        <i class="fas fa-hotdog float-icon icon-5"></i>
+        <i class="fas fa-cookie-bite float-icon icon-6"></i>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>Foodie<span class="highlight">Hub</span></span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#chefs" class="nav-link">Chefs</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Taste the Best, <br><span>Feel the Rest</span></h1>
+            <p class="hero-subtitle">Experience culinary excellence with our handcrafted dishes</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">
+                    <span>Explore Menu</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#reservation" class="btn btn-secondary">
+                    <span>Book a Table</span>
+                    <i class="fas fa-calendar-alt"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" alt="About Us">
+                    <div class="experience-badge">
+                        <span class="number">25+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-label">About Us</span>
+                    <h2 class="section-title">Welcome to <span class="highlight">FoodieHub</span></h2>
+                    <p class="section-desc">We are passionate about serving exceptional food crafted with the finest ingredients. Our journey began 25 years ago with a simple mission: to bring people together through unforgettable dining experiences.</p>
+                    <p class="section-desc">Every dish tells a story, every flavor creates a memory. Our expert chefs combine traditional recipes with modern culinary techniques to create masterpieces that delight your taste buds.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fresh Ingredients Daily</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Master Chefs</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Authentic Recipes</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Hygiene Certified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Dishes / Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Special <span class="highlight">Dishes</span></h2>
+                <p class="section-desc">Discover our handpicked selection of culinary delights</p>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="mains">Main Course</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card" data-category="mains">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Grilled Steak">
+                        <div class="menu-overlay">
+                            <a href="#grilled-steak-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Main Course</span>
+                        <h3 class="menu-title">Grilled Premium Steak</h3>
+                        <p class="menu-desc">Juicy grilled steak with herbs and spices</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$24.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-card" data-category="starters">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Caesar Salad">
+                        <div class="menu-overlay">
+                            <a href="#caesar-salad-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Starters</span>
+                        <h3 class="menu-title">Fresh Caesar Salad</h3>
+                        <p class="menu-desc">Crispy lettuce with parmesan and croutons</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$12.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card" data-category="mains">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1260968/pexels-photo-1260968.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pasta">
+                        <div class="menu-overlay">
+                            <a href="#pasta-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Main Course</span>
+                        <h3 class="menu-title">Creamy Pasta Carbonara</h3>
+                        <p class="menu-desc">Italian pasta with cream and bacon</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$18.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chocolate Cake">
+                        <div class="menu-overlay">
+                            <a href="#cake-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Desserts</span>
+                        <h3 class="menu-title">Chocolate Lava Cake</h3>
+                        <p class="menu-desc">Decadent chocolate cake with molten center</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$9.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="menu-card" data-category="drinks">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1337824/pexels-photo-1337824.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Smoothie">
+                        <div class="menu-overlay">
+                            <a href="#smoothie-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Drinks</span>
+                        <h3 class="menu-title">Tropical Smoothie</h3>
+                        <p class="menu-desc">Fresh fruit smoothie blend</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$7.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="menu-card" data-category="starters">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Soup">
+                        <div class="menu-overlay">
+                            <a href="#soup-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Starters</span>
+                        <h3 class="menu-title">Creamy Tomato Soup</h3>
+                        <p class="menu-desc">Rich and creamy tomato basil soup</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$8.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 7 -->
+                <div class="menu-card" data-category="mains">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Burger">
+                        <div class="menu-overlay">
+                            <a href="#burger-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Main Course</span>
+                        <h3 class="menu-title">Classic Beef Burger</h3>
+                        <p class="menu-desc">Juicy beef patty with cheese and veggies</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$15.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 8 -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ice Cream">
+                        <div class="menu-overlay">
+                            <a href="#icecream-modal" class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <span class="menu-category">Desserts</span>
+                        <h3 class="menu-title">Vanilla Ice Cream Sundae</h3>
+                        <p class="menu-desc">Premium vanilla with toppings</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">$6.99</span>
+                            <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Section -->
+    <section class="chefs" id="chefs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Team</span>
+                <h2 class="section-title">Meet Our <span class="highlight">Master Chefs</span></h2>
+                <p class="section-desc">Talented professionals dedicated to culinary excellence</p>
+            </div>
+
+            <div class="chefs-grid">
+                <div class="chef-card">
+                    <div class="chef-image">
+                        <img src="https://c.files.bbci.co.uk/2b30/live/d8d93720-ff2d-11ef-b50e-9d086302645f.jpg" alt="Chef">
+                        <div class="chef-overlay">
+                            <div class="chef-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <h3 class="chef-name">John Smith</h3>
+                        <span class="chef-role">Executive Chef</span>
+                    </div>
+                </div>
+
+                <div class="chef-card">
+                    <div class="chef-image">
+                        <img src="https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chef">
+                        <div class="chef-overlay">
+                            <div class="chef-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <h3 class="chef-name">Maria Garcia</h3>
+                        <span class="chef-role">Pastry Chef</span>
+                    </div>
+                </div>
+
+                <div class="chef-card">
+                    <div class="chef-image">
+                        <img src="https://www.chefssociety.org/collaborative_culinary_organization/wp-content/uploads/2015/08/chefs-society-david-lee1.jpg" alt="Chef">
+                        <div class="chef-overlay">
+                            <div class="chef-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <h3 class="chef-name">David Lee</h3>
+                        <span class="chef-role">Sous Chef</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container-fluid">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Food <span class="highlight">Gallery</span></h2>
+                <p class="section-desc">A visual feast of our culinary creations</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gallery">
+                    <div class="gallery-overlay">
+                        <a href="#gallery1" class="gallery-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gallery">
+                    <div class="gallery-overlay">
+                        <a href="#gallery2" class="gallery-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1260968/pexels-photo-1260968.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gallery">
+                    <div class="gallery-overlay">
+                        <a href="#gallery3" class="gallery-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </a>
+                    </div>
+                </div>
+             
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gallery">
+                    <div class="gallery-overlay">
+                        <a href="#gallery5" class="gallery-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </a>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">What Our <span class="highlight">Customers Say</span></h2>
+                <p class="section-desc">Real reviews from real food lovers</p>
+            </div>
+
+            <div class="reviews-slider">
+                <div class="review-card active">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Absolutely amazing food! The steak was cooked to perfection and the service was outstanding. Will definitely come back again!"</p>
+                    <div class="review-author">
+                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Customer">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="offers" id="offers">
+        <div class="offers-overlay"></div>
+        <div class="container">
+            <div class="offers-content">
+                <span class="offers-label">Limited Time Offer</span>
+                <h2 class="offers-title">Get 30% OFF on All Orders</h2>
+                <p class="offers-desc">Use code: <span class="promo-code">FOODIE30</span></p>
+                <div class="countdown" id="countdown">
+                    <div class="time-box">
+                        <span class="time" id="days">07</span>
+                        <span class="label">Days</span>
+                    </div>
+                    <div class="time-box">
+                        <span class="time" id="hours">23</span>
+                        <span class="label">Hours</span>
+                    </div>
+                    <div class="time-box">
+                        <span class="time" id="minutes">45</span>
+                        <span class="label">Minutes</span>
+                    </div>
+                    <div class="time-box">
+                        <span class="time" id="seconds">12</span>
+                        <span class="label">Seconds</span>
+                    </div>
+                </div>
+                <a href="#menu" class="btn btn-primary">
+                    <span>Order Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contact Us</span>
+                <h2 class="section-title">Get in <span class="highlight">Touch</span></h2>
+                <p class="section-desc">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Location</h4>
+                            <p>123 Food Street, Culinary City, FC 12345</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>info@foodiehub.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Sun: 10:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.682352830469!2d-73.98784368459395!3d40.74844097932863!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Foodie<span class="highlight">Hub</span></span>
+                    </div>
+                    <p>Experience culinary excellence with every bite. We serve passion on a plate.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 FoodieHub. All rights reserved. Made with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <a href="#home" class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- WhatsApp Chat Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Menu Detail Modals -->
+    <div id="grilled-steak-modal" class="modal">
+        <div class="modal-content">
+            <a href="#" class="modal-close">&times;</a>
+            <div class="modal-body">
+                <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Grilled Steak">
+                <h3>Grilled Premium Steak</h3>
+                <p>Juicy grilled steak with herbs and spices, served with roasted vegetables and mashed potatoes.</p>
+                <span class="modal-price">$24.99</span>
+                <button class="btn btn-primary">
+                    <span>Add to Cart</span>
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="caesar-salad-modal" class="modal">
+        <div class="modal-content">
+            <a href="#" class="modal-close">&times;</a>
+            <div class="modal-body">
+                <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Caesar Salad">
+                <h3>Fresh Caesar Salad</h3>
+                <p>Crispy lettuce with parmesan and croutons, topped with our special Caesar dressing.</p>
+                <span class="modal-price">$12.99</span>
+                <button class="btn btn-primary">
+                    <span>Add to Cart</span>
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Modals -->
+    <div id="gallery1" class="lightbox">
+        <a href="#" class="lightbox-close">&times;</a>
+        <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gallery">
+    </div>
+
+    <div id="gallery2" class="lightbox">
+        <a href="#" class="lightbox-close">&times;</a>
+        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gallery">
+    </div>
+</body>
+</html>
